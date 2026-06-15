@@ -64,4 +64,8 @@
     <loc>https://jirgensons.lv/tortilla-beef-kebabs.html</loc>
     <priority>0.80</priority>
   </url>
+  <url>
+    <loc>https://jirgensons.lv/pizza-dough.html</loc>
+    <priority>0.80</priority>
+  </url>
 </urlset>

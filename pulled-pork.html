@@ -4,10 +4,47 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Pulled Pork</title>
-  <meta name="description" content="Super tender, melt-in-your-mouth slow cooked pulled pork. Perfect for burgers, tacos, or eating straight out of the bowl." />
+  <meta name="description" content="Super tender pulled pork slow-cooked in a pot for 5 hours in a savory BBQ broth, paired with a fresh, crunchy homemade coleslaw. Perfect for burgers and tacos." />
   <link rel="stylesheet" href="./style.css" />
   
   <script data-goatcounter="https://elvijs.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org/",
+    "@type": "Recipe",
+    "name": "Slow-Cooked Pot Pulled Pork with Homemade Coleslaw",
+    "image": [
+      "https://elvijs.github.io/images/Pulled-Pork.jpg"
+    ],
+    "description": "Super tender pulled pork slow-cooked in a pot for 5 hours in a savory BBQ broth, paired with a fresh, crunchy homemade coleslaw.",
+    "prepTime": "PT20M",
+    "cookTime": "PT5H",
+    "totalTime": "PT5H20M",
+    "keywords": "pot pulled pork, slow cooked pork shoulder, homemade coleslaw, bbq pulled pork",
+    "recipeYield": "6-8 servings",
+    "recipeCategory": "Main Course",
+    "recipeCuisine": "BBQ",
+    "recipeIngredient": [
+      "Pork shoulder (Pork butt)",
+      "1 large onion, finely chopped",
+      "2-3 cloves garlic, finely chopped",
+      "1 cup chicken broth",
+      "1/2 jar BBQ sauce",
+      "A few tablespoons apple cider vinegar",
+      "Pork BBQ rub",
+      "1 white cabbage (~1.4 kg)",
+      "1 carrot",
+      "1 small onion",
+      "200 g mayonnaise",
+      "80 g heavy cream",
+      "2 tbsp white wine vinegar",
+      "1 tbsp lemon juice",
+      "4 tbsp sugar",
+      "Salt and black pepper to taste"
+    ]
+  }
+  </script>
 </head>
 <body>
   <main class="container recipe-page">
@@ -22,13 +59,14 @@
     <div class="recipe-meta">
       <span>Slow Cook</span>
       <span>Meat</span>
-      <span>Prep: 4 h</span>
+      <span>Cook: 5 h</span>
     </div>
 
     <div class="recipe-layout">
       <section class="recipe-box">
-        <h2>Coleslaw</h2>
         <h2>Ingredients</h2>
+        
+        <h3>Coleslaw</h3>
         <ul>
           <li>1 white cabbage (~1.4 kg)</li>
           <li>1 carrot</li>
@@ -40,12 +78,14 @@
           <li>4 tablespoons sugar</li>
           <li>Salt</li>
           <li>Black pepper</li>
-          <li>Pork BBQ rub</li>
         </ul>
+        
         <br>
-        <h2>Meat</h2>
-        <h2>Ingredients</h2>
+        
+        <h3>Meat</h3>
         <ul>
+          <li>Pork shoulder</li>
+          <li>Pork BBQ rub</li>
           <li>1 large onion, finely chopped</li>
           <li>2-3 cloves garlic, finely chopped</li>
           <li>1 cup chicken broth</li>
@@ -55,8 +95,9 @@
       </section>
 
       <section class="recipe-box">
-        <h2>Coleslaw</h2>
         <h2>Instructions</h2>
+        
+        <h3>Coleslaw</h3>
         <ol>
           <li>Cut the cabbage in half, remove the core, then slice it into thin strips.</li>
           <li>Grate the carrot directly into the sliced cabbage.</li>
@@ -65,23 +106,26 @@
           <li>Add the dressing to the cabbage and carrot mixture and combine well.</li>
           <li>Cover with plastic wrap and place in the refrigerator.</li>
         </ol>
+        
         <br>
-        <h2>Meat</h2>
-        <h2>Instructions</h2>
+        
+        <h3>Meat</h3>
         <ol>
-          <li>Finely chop the onion and garlic.</li>
-          <li>Mix with chicken broth, BBQ sauce, and apple cider vinegar.</li>
-          <li>Cut 3-5 cm long slits into the meat on both sides.</li>
-          <li>Rub the meat with the prepared mixture.</li>
-          <li>Place in the oven at 100°C.</li>
-          <li>Turn the meat every hour.</li>
+          <li>**Prepare the base:** Finely chop the onion and garlic.</li>
+          <li>**Make the broth:** In a bowl, mix the chicken broth, BBQ sauce, apple cider vinegar, and the chopped onion and garlic.</li>
+          <li>**Prep the meat:** Cut 3-5 cm long slits into the meat on both sides to allow the flavors to penetrate deep inside, and rub with Pork BBQ rub.</li>
+          <li>**Combine everything:** Place the meat into a large pot and pour the prepared BBQ broth mixture over it.</li>
+          <li>**Slow cook:** Cover the pot with a lid and let it slow-cook/simmer on low heat for about 5 hours until the meat is super tender and easily pulls apart.</li>
+          <li>**Shred:** Remove the meat from the pot, shred it using two forks, and mix in some of the remaining pot juices for maximum flavor.</li>
         </ol>
       </section>
     </div>
   </main>
+
   <div id="imageModal" class="image-modal" onclick="closeImage()">
-  <img id="modalImg" />
-</div>
+    <img id="modalImg" />
+  </div>
+
 <script>
 function openImage(src) {
   document.getElementById("modalImg").src = src;

@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Homemade Pizza Dough - Recipes</title>
+  <meta name="description" content="A tried and tested recipe for the perfect homemade pizza dough with 62% hydration and long cold fermentation." />
+  <link rel="stylesheet" href="./style.css" />
+  <script data-goatcounter="https://elvijs.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
+<body>
+  <main class="container recipe-page">
+    <a href="index.html" class="back-link">← Back to Recipes</a>
+    
+    <h1 class="recipe-title">Homemade Pizza Dough</h1>
+    
+    <div class="recipe-meta">
+      <span>Prep: 20 mins</span>
+      <span>Fermentation: 12h+</span>
+      <span>Hydration: 62%</span>
+      <span>Baking</span>
+    </div>
+
+    <div class="image-wrapper">
+      <img src="images/Pizza-Dough.jpeg" alt="Homemade Pizza Dough" class="recipe-hero-image" id="recipeImage" />
+    </div>
+
+    <div class="recipe-layout">
+      <section class="recipe-box">
+        <h2>Ingredients</h2>
+        <ul>
+          <li><strong>1 kg</strong> Flour</li>
+          <li><strong>620 ml</strong> Cold water</li>
+          <li><strong>25 g</strong> Fine salt</li>
+          <li><strong>3 g</strong> Dry yeast</li>
+          <li><strong>15 g</strong> Olive oil</li>
+        </ul>
+      </section>
+
+      <section class="recipe-box">
+        <h2>Instructions</h2>
+        <ol>
+          <li>Dissolve the dry yeast completely in the cold water.</li>
+          <li>Add half of the flour (500g) to the yeast-water mixture and knead thoroughly for 3–4 minutes.</li>
+          <li>Add the salt and continue mixing for about one more minute.</li>
+          <li>Add the remaining flour and olive oil, then knead everything vigorously for 5 minutes until the dough becomes smooth and uniform.</li>
+          <li>Let the dough rest for 1 hour at room temperature.</li>
+          <li>Divide the dough into balls (approximately 270g each).</li>
+          <li>Place the dough balls in a container and store in the fridge for at least 12 hours for cold fermentation.</li>
+          <li><strong>Before baking:</strong> Take the dough out of the fridge and let it sit at room temperature for 4–6 hours to activate and become stretchable.</li>
+        </ol>
+
+        <h2 style="margin-top: 24px; font-size: 1.2rem;">Storage & Freezing Option</h2>
+        <ul>
+          <li>Take the dough balls straight from the fridge, coat them thoroughly in olive oil, and wrap tightly in plastic wrap before putting them in the freezer.</li>
+          <li>Before using, remove from the freezer and keep at room temperature for 4–6 hours to let it thaw and rise naturally.</li>
+        </ul>
+      </section>
+    </div>
+  </main>
+
+  <div id="myModal" class="image-modal">
+    <img id="modalImg" src="" alt="Enlarged view" />
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Contact: <a href="mailto:elvijs@jirgensons.lv">elvijs@jirgensons.lv</a></p>
+    </div>
+  </footer>
+
+  <script>
+    const modal = document.getElementById("myModal");
+    const img = document.getElementById("recipeImage");
+    const modalImg = document.getElementById("modalImg");
+
+    if (img && modal && modalImg) {
+      img.onclick = function() {
+        modal.style.display = "flex";
+        modalImg.src = this.src;
+      }
+      modal.onclick = function() {
+        modal.style.display = "none";
+      }
+    }
+  </script>
+</body>
+</html>

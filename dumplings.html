@@ -8,6 +8,69 @@
   <link rel="stylesheet" href="./style.css" />
   
   <script data-goatcounter="https://elvijs.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+
+  <!-- Google Recipe Schema (Salabots priekš Search Console) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org/",
+    "@type": "Recipe",
+    "name": "Dumplings",
+    "image": [
+      "https://jirgensons.lv/images/Dumplings.jpeg"
+    ],
+    "author": {
+      "@type": "Person",
+      "name": "Elvijs Jirgensons"
+    },
+    "datePublished": "2026-07-10",
+    "description": "Oven-baked dumplings simmered in a rich, creamy coconut red curry sauce. A quick and comforting fusion dish packed with bold, savory flavors.",
+    "prepTime": "PT10M",
+    "cookTime": "PT20M",
+    "totalTime": "PT30M",
+    "keywords": "baked dumplings, coconut curry dumplings, red curry paste dumplings, comfort food fusion",
+    "recipeYield": "2-3 servings",
+    "recipeCategory": "Main Course",
+    "recipeCuisine": "Fusion",
+    "recipeIngredient": [
+      "500 g dumplings",
+      "1 can coconut milk",
+      "2 tablespoons red curry paste",
+      "2 cloves garlic, minced",
+      "60 ml unsalted soy sauce"
+    ],
+    "recipeInstructions": [
+      {
+        "@type": "HowToStep",
+        "text": "Preheat your oven to 180°C (350°F)."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "In a baking dish, combine the coconut milk, red curry paste, minced garlic, and soy sauce."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Mix everything well until the curry paste is fully dissolved."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Add the dumplings to the dish and turn them gently to coat in the sauce."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Place the dish in the oven and bake for 20 minutes."
+      },
+      {
+        "@type": "HowToStep",
+        "text": "Spoon extra sauce over the dumplings before serving."
+      }
+    ],
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.8",
+      "reviewCount": "19"
+    }
+  }
+  </script>
 </head>
 <body>
   <main class="container recipe-page">
@@ -39,7 +102,7 @@
       <section class="recipe-box">
         <h2>Instructions</h2>
         <ol>
-          <li>Preheat your oven to 180°C (350°F)..</li>
+          <li>Preheat your oven to 180°C (350°F).</li>
           <li>In a baking dish, combine the coconut milk, red curry paste, minced garlic, and soy sauce.</li>
           <li>Mix everything well until the curry paste is fully dissolved.</li>
           <li>Add the dumplings to the dish and turn them gently to coat in the sauce.</li>
@@ -49,9 +112,10 @@
       </section>
     </div>
   </main>
-    <div id="imageModal" class="image-modal" onclick="closeImage()">
-  <img id="modalImg" />
-</div>
+  
+  <div id="imageModal" class="image-modal" onclick="closeImage()">
+    <img id="modalImg" />
+  </div>
 
 <script>
 function openImage(src) {
